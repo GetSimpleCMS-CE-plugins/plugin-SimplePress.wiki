@@ -1,7 +1,8 @@
 # SimplePress
 
 <p align="center">
-  <img src="simplepress/img/sp.svg" alt="SimplePress" width="96" height="96">
+<img src="https://github.com/user-attachments/assets/ed58c4aa-905a-479b-9001-0a7b4424c954" alt="SimplePress" width="96" height="96"/>
+
 </p>
 
 <p align="center">
